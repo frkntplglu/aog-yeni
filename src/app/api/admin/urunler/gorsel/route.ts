@@ -29,7 +29,7 @@ export async function POST(request: Request) {
     const filename = `${randomBytes(16).toString("hex")}.webp`;
     const directory = productImageDirectory();
     await mkdir(directory, { recursive: true });
-    await writeFile(path.join(directory, filename), encoded, { flag: "wx", mode: 0o644 });
+    await writeFile(path.join(/* turbopackIgnore: true */ directory, filename), encoded, { flag: "wx", mode: 0o644 });
     return Response.json({ image: `/api/urun-gorselleri/${filename}` }, { status: 201, headers: noStore });
   } catch {
     return Response.json({ error: "Görsel yüklenemedi. Lütfen tekrar dene." }, { status: 503, headers: noStore });

@@ -5,5 +5,6 @@ export const productImageDirectory = () => process.env.PRODUCT_UPLOAD_DIR || pat
 export const uploadedImageName = /^[a-f0-9]{32}\.webp$/;
 export function uploadedImagePath(image: string) {
   const filename = image.replace(/^\/api\/urun-gorselleri\//, "");
-  return uploadedImageName.test(filename) ? path.join(productImageDirectory(), filename) : null;
+  // Uploads live on runtime storage and must not be traced into the build output.
+  return uploadedImageName.test(filename) ? path.join(/* turbopackIgnore: true */ productImageDirectory(), filename) : null;
 }

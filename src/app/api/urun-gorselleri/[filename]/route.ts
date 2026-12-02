@@ -6,7 +6,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ fil
   const { filename } = await params;
   if (!uploadedImageName.test(filename)) return new Response("Not found", { status: 404 });
   try {
-    const bytes = await readFile(path.join(productImageDirectory(), filename));
+    const bytes = await readFile(path.join(/* turbopackIgnore: true */ productImageDirectory(), filename));
     return new Response(new Uint8Array(bytes), { headers: { "Content-Type": "image/webp", "X-Content-Type-Options": "nosniff", "Cache-Control": "public, max-age=31536000, immutable" } });
   } catch { return new Response("Not found", { status: 404 }); }
 }
