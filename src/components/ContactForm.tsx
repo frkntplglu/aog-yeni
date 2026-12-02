@@ -3,14 +3,11 @@
 import { AnimatePresence, motion } from "motion/react";
 import { useState, type FormEvent } from "react";
 import { Send, CheckCircle2 } from "lucide-react";
+import { field, label, clearErrorOnInput } from "@/components/ui/formStyles";
 import { contact } from "@/data/site";
 
 type Errors = Partial<Record<"name" | "phone" | "message", string>>;
 
-const field =
-  "peer w-full border-0 border-b-2 border-white/20 bg-transparent px-0 pb-3 pt-6 text-lg text-white placeholder-transparent outline-none transition-colors focus:border-volt";
-const label =
-  "pointer-events-none absolute left-0 top-1 font-display text-sm font-semibold tracking-[0.15em] text-mist transition-all peer-placeholder-shown:top-6 peer-placeholder-shown:text-lg peer-focus:top-1 peer-focus:text-sm peer-focus:text-volt";
 
 export function ContactForm() {
   const [errors, setErrors] = useState<Errors>({});
@@ -45,7 +42,7 @@ export function ContactForm() {
   };
 
   return (
-    <form onSubmit={onSubmit} noValidate className="space-y-8">
+    <form onSubmit={onSubmit} onInput={clearErrorOnInput(setErrors)} noValidate className="space-y-8">
       <div className="grid gap-8 md:grid-cols-2">
         <div className="relative">
           <input id="name" name="name" placeholder="Ad Soyad" className={field} autoComplete="name" />

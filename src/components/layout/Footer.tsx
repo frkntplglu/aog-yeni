@@ -10,7 +10,7 @@ export function Footer() {
       <div className="mx-auto max-w-[1500px] px-5 md:px-10">
         <div className="grid gap-12 border-b border-white/10 pb-16 md:grid-cols-12">
           <div className="md:col-span-5">
-            <Logo size={80} />
+            <Logo size={112} />
             <p className="mt-6 max-w-sm text-mist">
               Clean Eat Stay Fit — antrenman, beslenme ve supplement planlamasıyla
               hedefine birebir koçlukla ulaş.
@@ -40,6 +40,9 @@ export function Footer() {
           <div className="md:col-span-3">
             <h3 className="font-display text-2xl font-bold text-volt">Menü</h3>
             <ul className="mt-5 space-y-2">
+              <li>
+                <Link href="/siparis-takip" className="font-display text-xl tracking-wide text-white/80 transition-colors hover:text-volt">Sipariş Takip</Link>
+              </li>
               {nav.map((n) => (
                 <li key={n.href}>
                   <Link

@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { Barlow, Barlow_Condensed } from "next/font/google";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { SiteChrome } from "@/components/layout/SiteChrome";
+import { CatalogProvider } from "@/components/CatalogProvider";
 import "./globals.css";
 
 const barlowCondensed = Barlow_Condensed({
@@ -44,9 +47,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           İçeriğe geç
         </a>
-        <Header />
-        <main id="main">{children}</main>
-        <Footer />
+        <Suspense fallback={<div className="min-h-dvh bg-ink" aria-busy aria-label="Sayfa yükleniyor" />}><CatalogProvider><SiteChrome header={<Header />} footer={<Footer />}>{children}</SiteChrome></CatalogProvider></Suspense>
       </body>
     </html>
   );

@@ -1,0 +1,47 @@
+{
+  "bio": [
+    "2013 yılında fitness koçluğuna başladım. 2014–2022 yılları arasında 11 yarışmaya katıldım ve birçoğunda 2. ve 3. oldum.",
+    "2019'da Türkiye Vücut Geliştirme Federasyonu'nun Antalya'da düzenlediği Dünya Şampiyonası seçmelerinde 1. olarak aynı yıl Birleşik Arap Emirlikleri'nde Türkiye'yi milli sporcu olarak temsil ettim.",
+    "Bugün Clean Eat Stay Fit'in kurucusu ve koçu olarak öğrencilerimi hedeflerine taşıyorum."
+  ],
+  "stats": [
+    {
+      "value": 2013,
+      "suffix": "",
+      "label": "Koçluğa başlangıç"
+    },
+    {
+      "value": 11,
+      "suffix": "",
+      "label": "Yarışma"
+    },
+    {
+      "value": 1,
+      "suffix": ".",
+      "label": "2019 DŞ seçmeleri"
+    },
+    {
+      "value": 13,
+      "suffix": "+",
+      "label": "Yıl deneyim"
+    }
+  ],
+  "timeline": [
+    {
+      "year": "2013",
+      "text": "Fitness koçluğuna başlangıç"
+    },
+    {
+      "year": "2014–22",
+      "text": "11 yarışma, birçok 2.lik ve 3.lük"
+    },
+    {
+      "year": "2019",
+      "text": "Antalya Dünya Şampiyonası seçmeleri 1.liği"
+    },
+    {
+      "year": "2019",
+      "text": "BAE'de Türkiye'yi milli sporcu olarak temsil"
+    }
+  ]
+}

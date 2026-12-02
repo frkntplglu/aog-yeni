@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Antrenman Planlama",
+    "text": "Sana özel, hedefine göre kurgulanmış antrenman planı.",
+    "icon": "dumbbell"
+  },
+  {
+    "title": "Beslenme Planlama",
+    "text": "Kişiye özel hazırlanan günlük beslenme planları.",
+    "icon": "salad"
+  },
+  {
+    "title": "Kardiyo Planlama",
+    "text": "Yağ yakımını hızlandıran kardiyo planlaması.",
+    "icon": "heart"
+  },
+  {
+    "title": "Supplement Planlama",
+    "text": "Forma daha hızlı ulaşman için supplement planlaması.",
+    "icon": "pill"
+  },
+  {
+    "title": "Form Kontrolü",
+    "text": "Düzenli form kontrolleri ve plan güncellemeleri.",
+    "icon": "scan"
+  },
+  {
+    "title": "WhatsApp İletişim",
+    "text": "WhatsApp üzerinden birebir iletişim ve destek.",
+    "icon": "message"
+  }
+]

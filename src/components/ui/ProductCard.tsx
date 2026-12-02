@@ -1,10 +1,11 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { motion, useMotionValue, useSpring, useTransform } from "motion/react";
 import { ArrowUpRight } from "lucide-react";
 import type { MouseEvent } from "react";
-import { formatPrice, productUrl, type Product } from "@/data/site";
+import { formatPrice, type Product } from "@/data/site";
 
 export function ProductCard({
   product,
@@ -43,12 +44,10 @@ export function ProductCard({
       onMouseLeave={reset}
       className="group relative flex flex-col overflow-hidden border border-white/10 bg-ink-2"
     >
-      <a
-        href={productUrl(product.slug)}
-        target="_blank"
-        rel="noopener noreferrer"
+      <Link
+        href={`/urun/${product.slug}`}
         className="absolute inset-0 z-10"
-        aria-label={`${product.title} — satın al`}
+        aria-label={`${product.title} — detayları gör`}
       />
       <div className="relative aspect-square overflow-hidden">
         <Image

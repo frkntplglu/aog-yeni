@@ -1,0 +1,227 @@
+[
+  {
+    "slug": "evde-ekipmansiz-egzersiz-rehberi-e-book",
+    "title": "Evde Ekipmansız Egzersiz Rehberi E-Book",
+    "group": "Tekil",
+    "category": "Fitness",
+    "price": 209,
+    "oldPrice": 299,
+    "duration": "E-Book",
+    "image": "/images/products/evde-egzersiz-rehberi-ebook.jpeg",
+    "summary": "Evde ya da müsait olduğunuz her yerde herhangi bir ekipman olmadan vücut ağırlığınız ile yapacağınız mükemmel bir e-kitap. Sizi forma sokacak bu e-kitabı şu an indirebilir ve egzersizlere başlayabilirsiniz.",
+    "features": [
+      "Egzersiz videoları",
+      "Beslenme ipuçları"
+    ]
+  },
+  {
+    "slug": "6-haftalik-clean-eat-stay-fit-programi",
+    "title": "6 Haftalık CLEAN EAT STAY FIT Programı",
+    "group": "CLEAN EAT STAY FIT",
+    "category": "Beslenme",
+    "price": 2900,
+    "duration": "6 Hafta",
+    "image": "/images/products/6-hafta-cleaneatstayfit-program-kopya.jpg",
+    "features": [
+      "WhatsApp Desteği",
+      "Beslenme Programı",
+      "Antrenman Programı",
+      "Supplement önerisi",
+      "Multivitamin önerisi",
+      "Gün içinde soru-cevap",
+      "Haftalık değerlendirme"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "12-haftalik-clean-eat-stay-fit-programi",
+    "title": "12 Haftalık CLEAN EAT STAY FIT Programı",
+    "group": "CLEAN EAT STAY FIT",
+    "category": "Beslenme",
+    "price": 4500,
+    "duration": "12 Hafta",
+    "image": "/images/products/12-hafta-cleaneatstayfit-program.jpg",
+    "features": [
+      "WhatsApp Desteği",
+      "Beslenme Programı",
+      "Antrenman Programı",
+      "Supplement önerisi",
+      "Multivitamin önerisi",
+      "Gün içinde soru-cevap",
+      "Haftalık değerlendirme"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "24-haftalik-clean-eat-stay-fit-programi",
+    "title": "24 Haftalık CLEAN EAT STAY FIT Programı",
+    "group": "CLEAN EAT STAY FIT",
+    "category": "Beslenme",
+    "price": 7900,
+    "duration": "24 Hafta",
+    "image": "/images/products/24-hafta-cleaneatstayfit-program-2.jpg",
+    "features": [
+      "WhatsApp Desteği",
+      "Beslenme Programı",
+      "Antrenman Programı",
+      "Supplement önerisi",
+      "Multivitamin önerisi",
+      "Gün içinde soru-cevap",
+      "Haftalık değerlendirme"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "3-aylik-ileri-seviye-program",
+    "title": "3 Aylık İleri Seviye Program (Kür Destekli)",
+    "group": "İleri Seviye",
+    "category": "Fitness",
+    "price": 14000,
+    "duration": "3 Ay",
+    "image": "/images/products/3-aylk-ileri-seviye-kur-destekli.jpg",
+    "features": [
+      "WhatsApp Desteği",
+      "Beslenme Programı",
+      "Antrenman Programı",
+      "Supplement önerisi",
+      "Multivitamin önerisi",
+      "Gün içinde soru-cevap",
+      "Haftalık değerlendirme",
+      "Kan değerleri listesi",
+      "Kür planlaması",
+      "Kür sonu PCT planlaması"
+    ]
+  },
+  {
+    "slug": "6-aylik-ileri-seviye-program-kur-destekli",
+    "title": "6 Aylık İleri Seviye Program (Kür Destekli)",
+    "group": "İleri Seviye",
+    "category": "Fitness",
+    "price": 25000,
+    "duration": "6 Ay",
+    "image": "/images/products/6-aylk-ileri-seviye-kur-destekli.jpg",
+    "features": [
+      "WhatsApp Desteği",
+      "Beslenme Programı",
+      "Antrenman Programı",
+      "Supplement önerisi",
+      "Multivitamin önerisi",
+      "Gün içinde soru-cevap",
+      "Haftalık değerlendirme",
+      "Kan değerleri listesi",
+      "Kür planlaması",
+      "Kür sonu PCT planlaması"
+    ]
+  },
+  {
+    "slug": "clean-eat-stay-fit-vip-uyelik-aylik",
+    "title": "CLEAN EAT STAY FIT VIP Üyelik (Aylık)",
+    "group": "CLEAN EAT STAY FIT",
+    "category": "Beslenme",
+    "price": 7000,
+    "duration": "Aylık",
+    "image": "/images/products/24-hafta-cleaneatstayfit-program.jpg",
+    "features": [
+      "Beslenme planı",
+      "Antrenman planı",
+      "Supplement ve vitamin planı",
+      "Kardiyo ve karın egzersizleri planı",
+      "Gün içi soru cevap (saat sınırlaması yok)",
+      "Haftalık değerlendirme (FaceTime)",
+      "Kan değerleri analizi ve yorumlama"
+    ],
+    "featured": true
+  },
+  {
+    "slug": "antrenman-programi",
+    "title": "Antrenman Programı",
+    "group": "Tekil",
+    "category": "Fitness",
+    "price": 1400,
+    "duration": "Program",
+    "image": "/images/products/cleaneatstayfit-antrenman-program.jpg",
+    "summary": "Hedefinize yönelik kişiye özel olarak hazırlanan antrenman programı. Bir defaya mahsus olarak düzenlenir.",
+    "features": [
+      "Kişiye özel antrenman programı",
+      "Bir defaya mahsus düzenleme"
+    ]
+  },
+  {
+    "slug": "beslenme-programi",
+    "title": "Beslenme Programı",
+    "group": "Tekil",
+    "category": "Beslenme",
+    "price": 1400,
+    "duration": "Program",
+    "image": "/images/products/cleaneatstayfit-beslenme-program.jpg",
+    "summary": "Yoğun iş temposunda spora zaman ayıramayan ve sağlıklı beslenmek isteyen, yaptığı spora uygun beslenmeyen ya da makro ve mikro besinlerin gram ve kalorileri belirlenmiş planlı bir beslenme programı isteyen kişiler bu programa buradan ulaşabilir.",
+    "features": [
+      "Kişiye özel beslenme programı",
+      "Makro ve mikro besin değerleri",
+      "Gram ve kalorisi belirlenmiş öğünler"
+    ]
+  },
+  {
+    "slug": "3-aylik-yarismaci-paketi-programi",
+    "title": "3 Aylık Yarışmacı Paketi Programı",
+    "group": "Yarışmacı",
+    "category": "Fitness",
+    "price": 18000,
+    "duration": "3 Ay",
+    "image": "/images/products/3-aylk-yarsmac-paketi-program.jpg",
+    "features": [
+      "WhatsApp Desteği",
+      "Beslenme Programı",
+      "Antrenman Programı",
+      "Supplement önerisi",
+      "Multivitamin önerisi",
+      "Gün içinde soru-cevap",
+      "Haftalık değerlendirme",
+      "Kan değerleri listesi",
+      "Kür planlaması",
+      "Yarışa son 3 ay kala ayda 2 kez poz dersi çalışmaları"
+    ]
+  },
+  {
+    "slug": "6-aylik-yarismaci-paketi-programi",
+    "title": "6 Aylık Yarışmacı Paketi Programı",
+    "group": "Yarışmacı",
+    "category": "Fitness",
+    "price": 32000,
+    "duration": "6 Ay",
+    "image": "/images/products/6-aylk-yarsmac-paketi-program.jpg",
+    "features": [
+      "WhatsApp Desteği",
+      "Beslenme Programı",
+      "Antrenman Programı",
+      "Supplement önerisi",
+      "Multivitamin önerisi",
+      "Gün içinde soru-cevap",
+      "Haftalık değerlendirme",
+      "Kan değerleri listesi",
+      "Kür planlaması",
+      "Yarışa son 3 ay kala ayda 2 kez poz dersi çalışmaları"
+    ]
+  },
+  {
+    "slug": "12-aylik-yarismaci-paketi-programi",
+    "title": "12 Aylık Yarışmacı Paketi Programı",
+    "group": "Yarışmacı",
+    "category": "Fitness",
+    "price": 50000,
+    "duration": "12 Ay",
+    "image": "/images/products/12-aylk-yarsmac-paketi-program.jpg",
+    "features": [
+      "WhatsApp Desteği",
+      "Beslenme Programı",
+      "Antrenman Programı",
+      "Supplement önerisi",
+      "Multivitamin önerisi",
+      "Gün içinde soru-cevap",
+      "Haftalık değerlendirme",
+      "Kan değerleri listesi",
+      "Kür planlaması",
+      "Yarışa son 3 ay kala ayda 2 kez poz dersi çalışmaları"
+    ]
+  }
+]

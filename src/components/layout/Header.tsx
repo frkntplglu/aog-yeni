@@ -4,9 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "motion/react";
 import { useEffect, useState } from "react";
-import { Menu, X, ArrowUpRight } from "lucide-react";
+import { Menu, X, ArrowUpRight, Search } from "lucide-react";
 import { nav, contact } from "@/data/site";
 import { Logo } from "@/components/ui/Logo";
+import { CartButton } from "@/components/cart/CartButton";
 
 export function Header() {
   const pathname = usePathname();
@@ -14,6 +15,7 @@ export function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [hidden, setHidden] = useState(false);
   const [open, setOpen] = useState(false);
+  const isCustomerPage = pathname === "/siparis-takip";
 
   useMotionValueEvent(scrollY, "change", (y) => {
     const prev = scrollY.getPrevious() ?? 0;
@@ -37,11 +39,11 @@ export function Header() {
         animate={{ y: hidden ? "-110%" : "0%" }}
         transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
         className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
-          scrolled ? "bg-ink/95 md:bg-ink/80 md:backdrop-blur-xl" : "bg-transparent"
+          isCustomerPage ? "bg-ink" : scrolled ? "bg-ink/95 md:bg-ink/80 md:backdrop-blur-xl" : "bg-transparent"
         }`}
       >
-        <div className="mx-auto flex h-20 max-w-[1500px] items-center justify-between px-5 md:px-10">
-          <Logo size={52} />
+        <div className="mx-auto flex h-24 max-w-[1500px] items-center justify-between px-5 md:px-10">
+          <Logo size={64} />
 
           <nav className="hidden items-center gap-1 lg:flex" aria-label="Ana menü">
             {nav.map((item) => (
@@ -65,6 +67,17 @@ export function Header() {
           </nav>
 
           <div className="flex items-center gap-3">
+            <Link
+              href="/siparis-takip"
+              onClick={() => setOpen(false)}
+              aria-label="Sipariş Takip"
+              title="Sipariş Takip"
+              className="inline-flex min-h-10 items-center justify-center gap-2 px-1 text-white/80 transition-colors hover:text-volt"
+            >
+              <Search className="size-5" />
+              <span className="hidden font-display text-base font-semibold xl:inline">Sipariş Takip</span>
+            </Link>
+            <CartButton onNavigate={() => setOpen(false)} />
             <Link
               href="/iletisim"
               className="hidden -skew-x-6 bg-volt px-5 py-2.5 font-display text-lg font-bold tracking-wide text-ink transition-colors hover:bg-white sm:inline-flex"

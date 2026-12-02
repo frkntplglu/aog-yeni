@@ -2,7 +2,7 @@
 
 import { AnimatePresence, LayoutGroup, motion } from "motion/react";
 import { useMemo, useState } from "react";
-import { products, type ProductGroup } from "@/data/site";
+import type { Product, ProductGroup } from "@/lib/products/types";
 import { ProductCard } from "@/components/ui/ProductCard";
 
 type Filter = "Tümü" | ProductGroup;
@@ -22,7 +22,7 @@ const sorts: { value: Sort; label: string }[] = [
   { value: "desc", label: "Fiyat ↓" },
 ];
 
-export function ProductsGrid() {
+export function ProductsGrid({ products }: { products: Product[] }) {
   const [filter, setFilter] = useState<Filter>("Tümü");
   const [sort, setSort] = useState<Sort>("default");
 
@@ -31,7 +31,7 @@ export function ProductsGrid() {
     if (sort === "asc") return [...l].sort((a, b) => a.price - b.price);
     if (sort === "desc") return [...l].sort((a, b) => b.price - a.price);
     return l;
-  }, [filter, sort]);
+  }, [filter, sort, products]);
 
   return (
     <LayoutGroup>

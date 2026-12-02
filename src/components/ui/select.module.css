@@ -1,0 +1,25 @@
+.root { min-width: 0; position: relative; }
+.trigger { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 44px; padding: 11px 13px; border: 1px solid #dfe4ec; border-radius: 6px; background: #fff; color: #24324c; text-align: left; font: inherit; font-size: 12px; font-weight: 400; cursor: pointer; transition: border-color .18s, box-shadow .18s; }
+.trigger:hover:not(:disabled) { border-color: #a4b1c5; }
+.trigger[aria-expanded=true] { border-color: #687aa0; box-shadow: 0 0 0 3px #687aa010; }
+.trigger:focus-visible { outline: 2px solid #687aa0; outline-offset: 2px; }
+.trigger:disabled { opacity: .55; cursor: not-allowed; }
+.value, .placeholder { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.placeholder { color: #8c96a7; }
+.trigger > svg { flex-shrink: 0; color: #7c889c; transition: transform .18s; }
+.rotated { transform: rotate(180deg); }
+.dropdown { position: fixed; inset: auto; margin: 0; padding: 5px; border: 1px solid #e1e6ef; border-radius: 9px; background: #fff; color: #24324c; box-shadow: 0 10px 35px #101a381a, 0 2px 6px #101a380a; font-family: var(--font-sans); font-size: 12px; overflow: hidden; outline: none; }
+.dropdown:popover-open { display: flex; flex-direction: column; animation: appear .14s ease-out; }
+.search { display: flex; align-items: center; gap: 9px; padding: 7px 9px 10px; border-bottom: 1px solid #edf0f4; margin-bottom: 5px; color: #8793a7; flex-shrink: 0; }
+.dropdown .search input { min-width: 0; width: 100%; border: 0; border-radius: 0; padding: 3px 0; margin: 0; color: #24324c; background: transparent; box-shadow: none; outline: none; font: inherit; font-weight: 400; }
+.dropdown .search input:focus-visible { outline: none; }
+.list { overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #d3dbe7 transparent; min-height: 0; }
+.option { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 39px; padding: 10px; margin: 2px 0; border-radius: 5px; cursor: pointer; line-height: 1.4; }
+.option > span { overflow-wrap: anywhere; }
+.option > svg { flex-shrink: 0; color: #6e812b; }
+.active { background: #f1f4f8; }
+.selected { color: #25391b; background: #f0f6e4; font-weight: 500; }
+.selected.active { background: #e7f0d5; }
+.empty { text-align: center; color: #8b96a7; padding: 24px 10px; }
+@keyframes appear { from { opacity: 0; translate: 0 -3px; } to { opacity: 1; translate: 0 0; } }
+@media(prefers-reduced-motion:reduce) { .dropdown:popover-open { animation: none; } }

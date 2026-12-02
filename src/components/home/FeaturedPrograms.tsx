@@ -1,10 +1,13 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { products } from "@/data/site";
+import { connection } from "next/server";
+import { listProducts } from "@/lib/server/products";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ProductCard } from "@/components/ui/ProductCard";
 
-export function FeaturedPrograms() {
+export async function FeaturedPrograms() {
+  await connection();
+  const products = await listProducts();
   const featured = products.filter((p) => p.featured);
   return (
     <section className="grain relative overflow-hidden bg-navy py-24 md:py-36">

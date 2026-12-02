@@ -1,0 +1,39 @@
+{
+  "contact": {
+    "name": "Ali Osman Gürsoy",
+    "brand": "Clean Eat Stay Fit",
+    "phone": "0 537 265 42 00",
+    "phoneHref": "tel:+905372654200",
+    "whatsapp": "https://wa.me/905372654200",
+    "address": "Patlangıç, 317. Sk. No: 12/A, 48300 Fethiye/Muğla",
+    "mapsQuery": "Patlangıç 317. Sk. No:12/A 48300 Fethiye Muğla",
+    "instagram": "https://www.instagram.com/aog08/",
+    "instagramHandle": "@aog08",
+    "youtube": "https://www.youtube.com/c/AliOsmanG%C3%9CRSOY"
+  },
+  "nav": [
+    {
+      "href": "/",
+      "label": "Anasayfa"
+    },
+    {
+      "href": "/egitimler",
+      "label": "Eğitimler"
+    },
+    {
+      "href": "/donusumler",
+      "label": "Dönüşümler"
+    },
+    {
+      "href": "/blog",
+      "label": "Blog"
+    },
+    {
+      "href": "/iletisim",
+      "label": "İletişim"
+    }
+  ],
+  "hero": {
+    "tagline": "Değişim sende başlar. Yaşam standartlarını değiştirmeden değişim bekleme."
+  }
+}

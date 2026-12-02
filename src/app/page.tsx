@@ -6,6 +6,7 @@ import { FeaturedPrograms } from "@/components/home/FeaturedPrograms";
 import { Transformations } from "@/components/home/Transformations";
 import { CtaBanner } from "@/components/layout/CtaBanner";
 import { Marquee } from "@/components/ui/Marquee";
+import { Suspense } from "react";
 
 export default function Home() {
   return (
@@ -27,7 +28,7 @@ export default function Home() {
       <Services />
       <ScrollText />
       <About />
-      <FeaturedPrograms />
+      <Suspense fallback={<div className="min-h-96 bg-navy" aria-label="Eğitimler yükleniyor" aria-busy />}><FeaturedPrograms /></Suspense>
       <Transformations />
       <CtaBanner />
     </>

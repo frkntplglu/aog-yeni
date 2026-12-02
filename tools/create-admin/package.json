@@ -1,0 +1,7 @@
+{
+  "name": "create-admin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "bin": { "create-admin": "index.mjs" }
+}
